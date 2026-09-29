@@ -50,7 +50,8 @@ Material:
     - _QueueOffset: 0
     - _alpha: 3.51
     - _multplay_size: 0.97
-    - _quant_bolinhas: 15.7
+    - _quant_bolinhas: 15.64
+    - _rotate_velocity: 1
     m_Colors:
     - _Color: {r: 0.6037736, g: 0.36762333, b: 0.33321467, a: 0}
   m_BuildTextureStacks: []

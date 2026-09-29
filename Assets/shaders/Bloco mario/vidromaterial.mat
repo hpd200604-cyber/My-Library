@@ -40,9 +40,11 @@ Material:
     m_Floats:
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _size: 1.07
+    - _rotate_velocty: 1
+    - _size: 0.12
     - _wodow_power: 0.7
     m_Colors:
+    - _Axis_rotation: {r: 0, g: 0, b: 0, a: 0}
     - _VidroColor: {r: 0.23153257, g: 0.3454657, b: 0.4056604, a: 0}
     - _widow_power: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
