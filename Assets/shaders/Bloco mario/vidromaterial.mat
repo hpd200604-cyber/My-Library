@@ -40,12 +40,15 @@ Material:
     m_Floats:
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _rotate_velocty: 1
+    - _rotate_velocty: 100
     - _size: 0.12
-    - _wodow_power: 0.7
+    - _wodow_power: 0.69
+    - _x_axis: 1
+    - _y_axis: 1
+    - _z_axis: 1
     m_Colors:
-    - _Axis_rotation: {r: 0, g: 0, b: 0, a: 0}
-    - _VidroColor: {r: 0.23153257, g: 0.3454657, b: 0.4056604, a: 0}
+    - _Axis_rotation: {r: 0, g: 1, b: 0, a: 0}
+    - _VidroColor: {r: 0.23642753, g: 0.28473204, b: 0.6509434, a: 0}
     - _widow_power: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

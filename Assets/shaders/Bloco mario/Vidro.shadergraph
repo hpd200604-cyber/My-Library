@@ -13,10 +13,16 @@
             "m_Id": "5276aa4f1a6a4d2187321246360f57ea"
         },
         {
-            "m_Id": "5f746ebf5730421d9883047fd112426b"
+            "m_Id": "f06226b509764c93aa9d563897e6e6ce"
         },
         {
-            "m_Id": "f06226b509764c93aa9d563897e6e6ce"
+            "m_Id": "0813e45f3c7f49a9b39b60ec4dd9e755"
+        },
+        {
+            "m_Id": "bbfd4743e1d4481b908508a389801e70"
+        },
+        {
+            "m_Id": "c8d56840f7e94588b548a98183c5f4fc"
         }
     ],
     "m_Keywords": [],
@@ -50,9 +56,6 @@
         },
         {
             "m_Id": "ea92d23b5e444aaca44589f19d358270"
-        },
-        {
-            "m_Id": "3799eaa3eb3d419d9b5bc0c10d73f928"
         },
         {
             "m_Id": "3875a06670b64af2ab7ca6f621b12615"
@@ -439,6 +442,34 @@
 }
 
 {
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+    "m_ObjectId": "0813e45f3c7f49a9b39b60ec4dd9e755",
+    "m_Guid": {
+        "m_GuidSerialized": "44f2f246-f64d-42a7-b162-7a247ab3ee73"
+    },
+    "m_Name": "x axis",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "x axis",
+    "m_DefaultReferenceName": "_x_axis",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_Value": 0.0,
+    "m_FloatType": 0,
+    "m_RangeValues": {
+        "x": 0.0,
+        "y": 1.0
+    }
+}
+
+{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
     "m_ObjectId": "11c8de8966f64c108ec21b1153c14b65",
@@ -786,42 +817,6 @@
 
 {
     "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.PropertyNode",
-    "m_ObjectId": "3799eaa3eb3d419d9b5bc0c10d73f928",
-    "m_Group": {
-        "m_Id": ""
-    },
-    "m_Name": "Property",
-    "m_DrawState": {
-        "m_Expanded": true,
-        "m_Position": {
-            "serializedVersion": "2",
-            "x": -1159.9998779296875,
-            "y": -391.0,
-            "width": 142.99993896484376,
-            "height": 33.999969482421878
-        }
-    },
-    "m_Slots": [
-        {
-            "m_Id": "d6bd8c6f31be45f1b010053952a751ba"
-        }
-    ],
-    "synonyms": [],
-    "m_Precision": 0,
-    "m_PreviewExpanded": true,
-    "m_DismissedVersion": 0,
-    "m_PreviewMode": 0,
-    "m_CustomColors": {
-        "m_SerializableColors": []
-    },
-    "m_Property": {
-        "m_Id": "5f746ebf5730421d9883047fd112426b"
-    }
-}
-
-{
-    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicValueMaterialSlot",
     "m_ObjectId": "383fb44ea5194080bc73ca1ffb90d971",
     "m_Id": 0,
@@ -880,10 +875,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1891.0,
-            "y": -1891.0001220703125,
+            "x": -1835.9998779296875,
+            "y": -1870.0,
             "width": 147.0,
-            "height": 34.0
+            "height": 34.0001220703125
         }
     },
     "m_Slots": [
@@ -1317,34 +1312,6 @@
 }
 
 {
-    "m_SGVersion": 1,
-    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector3ShaderProperty",
-    "m_ObjectId": "5f746ebf5730421d9883047fd112426b",
-    "m_Guid": {
-        "m_GuidSerialized": "1b9eb8bc-ad8c-4665-90c3-e7a3ba9fd638"
-    },
-    "m_Name": "Axis rotation",
-    "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "Axis rotation",
-    "m_DefaultReferenceName": "_Axis_rotation",
-    "m_OverrideReferenceName": "",
-    "m_GeneratePropertyBlock": true,
-    "m_UseCustomSlotLabel": false,
-    "m_CustomSlotLabel": "",
-    "m_DismissedVersion": 0,
-    "m_Precision": 0,
-    "overrideHLSLDeclaration": false,
-    "hlslDeclarationOverride": 0,
-    "m_Hidden": false,
-    "m_Value": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 0.0
-    }
-}
-
-{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.Vector3MaterialSlot",
     "m_ObjectId": "6337d5bcac4e4d43815ebcd19aef327c",
@@ -1626,10 +1593,16 @@
             "m_Id": "5276aa4f1a6a4d2187321246360f57ea"
         },
         {
-            "m_Id": "5f746ebf5730421d9883047fd112426b"
+            "m_Id": "f06226b509764c93aa9d563897e6e6ce"
         },
         {
-            "m_Id": "f06226b509764c93aa9d563897e6e6ce"
+            "m_Id": "0813e45f3c7f49a9b39b60ec4dd9e755"
+        },
+        {
+            "m_Id": "bbfd4743e1d4481b908508a389801e70"
+        },
+        {
+            "m_Id": "c8d56840f7e94588b548a98183c5f4fc"
         }
     ]
 }
@@ -1946,8 +1919,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -2126.0,
-            "y": -2308.0,
+            "x": -2016.0,
+            "y": -2304.0,
             "width": 128.0,
             "height": 125.0
         }
@@ -2179,9 +2152,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1020.0,
-            "y": -2427.0,
-            "width": 208.0,
+            "x": -974.0001220703125,
+            "y": -2283.000244140625,
+            "width": 208.00006103515626,
             "height": 360.0
         }
     },
@@ -2424,6 +2397,34 @@
 }
 
 {
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+    "m_ObjectId": "bbfd4743e1d4481b908508a389801e70",
+    "m_Guid": {
+        "m_GuidSerialized": "9f166582-e579-4ffb-9aa9-ea490b3acacb"
+    },
+    "m_Name": "y axis",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "y axis",
+    "m_DefaultReferenceName": "_y_axis",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_Value": 0.0,
+    "m_FloatType": 0,
+    "m_RangeValues": {
+        "x": 0.0,
+        "y": 1.0
+    }
+}
+
+{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicVectorMaterialSlot",
     "m_ObjectId": "be3ab536e23b4f409b27e4e1973cabae",
@@ -2459,8 +2460,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1232.0,
-            "y": -2358.0,
+            "x": -1261.0001220703125,
+            "y": -2306.000244140625,
             "width": 128.0,
             "height": 125.0
         }
@@ -2512,6 +2513,34 @@
     "m_Value": 0.5,
     "m_DefaultValue": 0.5,
     "m_Labels": []
+}
+
+{
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+    "m_ObjectId": "c8d56840f7e94588b548a98183c5f4fc",
+    "m_Guid": {
+        "m_GuidSerialized": "a18e6b1c-5771-4d0b-ada3-6dec0d255a86"
+    },
+    "m_Name": "z axis",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "z axis",
+    "m_DefaultReferenceName": "_z_axis",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_Value": 0.0,
+    "m_FloatType": 0,
+    "m_RangeValues": {
+        "x": 0.0,
+        "y": 1.0
+    }
 }
 
 {
@@ -2650,29 +2679,6 @@
     "m_ObjectId": "d4ac8eadd23546b6b0dff24d520d4997",
     "m_Id": 0,
     "m_DisplayName": "Out",
-    "m_SlotType": 1,
-    "m_Hidden": false,
-    "m_ShaderOutputName": "Out",
-    "m_StageCapability": 3,
-    "m_Value": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0
-    },
-    "m_DefaultValue": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0
-    },
-    "m_Labels": []
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Vector3MaterialSlot",
-    "m_ObjectId": "d6bd8c6f31be45f1b010053952a751ba",
-    "m_Id": 0,
-    "m_DisplayName": "Axis rotation",
     "m_SlotType": 1,
     "m_Hidden": false,
     "m_ShaderOutputName": "Out",
